@@ -159,7 +159,7 @@
 
    #:nget-desc
    #:nlist-desc
-   #:vairable-desc
+   #:variable-desc
    #:name-of
    #:type-desc-of
    #:callable-desc
